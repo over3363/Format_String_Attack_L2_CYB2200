@@ -39,7 +39,7 @@ int main(int argc, char *argv[])
     scanf("%s", user_input); /* getting a string from user */
     
     /* Vulnerable place */
-    printf(user_input); 
+11    printf(user_input); 
     printf("\n");
 
     return 0;
